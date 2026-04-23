@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Survey</title>
+<style>
+.card img {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f1ef;
+    color: #000;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    background: #000;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.title {
+    font-size: 80px;
+    font-weight: 900;
+    margin-top: 60px;
+}
+
+.subtext {
+    margin-top: 20px;
+    color: #444;
+}
+
+.section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.question-title {
+    font-size: 70px;
+    font-weight: 900;
+}
+
+.options {
+    margin-top: 40px;
+    line-height: 2;
+    font-size: 18px;
+}
+
+.card {
+    width: 350px;
+    height: 350px;
+    border: 2px solid #000;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.dot {
+    width: 30px;
+    height: 30px;
+    background: #000;
+    border-radius: 50%;
+    position: absolute;
+    top: -15px;
+    right: -15px;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: none;
+    background: #000;
+    color: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="logo">P2HЭ</div>
+    </div>
+
+    <h1 class="title">SURVEY</h1>
+    <p class="subtext">DANIIL, ALAN, GIBOY</p>
+
+    <div class="section">
+        <div>
+            <h2 class="question-title">1ST QUESTION</h2>
+            <div class="options">
+                <label><input type="radio" name="q1"> A FIRST OPTION</label><br>
+                <label><input type="radio" name="q1"> B SECOND OPTION</label><br>
+                <label><input type="radio" name="q1"> C THIRD OPTION</label><br>
+                <label><input type="radio" name="q1"> D FOURTH OPTION</label>
+            </div>
+            <button class="btn">Next</button>
+        </div>
+
+ <div class="card">
+    <div class="dot"></div>
+    <img src="https://i.pinimg.com/originals/77/91/1a/77911ad550c178f4e9c11e13db75dc97.png" alt="illustration">
+</div>
+    </div>
+
+</div>
+
+</body>
+</html>
